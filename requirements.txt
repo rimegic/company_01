@@ -1,0 +1,8 @@
+pytchat
+openai
+groq
+elevenlabs
+pyvts
+gradio
+python-dotenv
+pygame
